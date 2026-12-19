@@ -30,7 +30,7 @@ jobs:
           aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
           aws-region: us-east-1
       - name: deploy
-        uses: aws-actions/aws-cloudformation-github-deploy@e40de524156c37ca61b7bad194756c01452188fc # v2.4.0
+        uses: aws-actions/aws-cloudformation-github-deploy@1d685da2b68ca2573123a1dbdf23755b7d6fc9a4 # v2.5.0
         with:
           name: masarakki-infra-global
           template: global.yml
